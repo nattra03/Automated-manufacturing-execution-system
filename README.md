@@ -1,0 +1,1 @@
+A comprehensive SQL-based Manufacturing Execution System designed for end-to-end production automation. Features automated Just-In-Time inventory management , dynamic load balancing across workstations , and holiday-aware production scheduling. Includes a full suite of analytical views for executive-level business intelligence.
